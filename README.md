@@ -32,9 +32,12 @@ Product screenshots live in `public/screenshots/`:
 | ------------------- | ------------------------ |
 | `overview.png`      | Hero / Private section   |
 | `map-view.png`      | One map section          |
+| `explored-areas.png` | Explored areas section |
+| `when-was-i-here.png` | When was I here? section |
+| `trails-places.png` | Trails & places section  |
 | `routes.png`        | Smart sync section       |
 | `details.png`       | Filter & find section    |
-| `export.png`        | Export & share section   |
+| `export.png`        | Plan & export section    |
 
 Replace any of these to update the imagery. The OG/social preview image is
 `overview.png` (configured in `src/layouts/Layout.astro`).

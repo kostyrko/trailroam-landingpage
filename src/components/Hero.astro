@@ -2,9 +2,6 @@
 import Icon from "./Icon.astro";
 import { withBase } from "../lib/asset";
 
-// No Chrome Web Store listing exists yet — point the primary CTA at the
-// extension repo's README install steps. Swap `href` for the Web Store URL
-// once the extension is published.
 const installHref = "https://chromewebstore.google.com/detail/trailroam-for-strava/gmgjagnoidahjplbkhiibakbpofdoebj";
 const githubHref = "https://github.com/kostyrko/trailroam-for-strava";
 const docsHref = "https://kostyrko.github.io/trailroam-docs/docs/strava/intro";
@@ -17,9 +14,9 @@ const logo = withBase("/logo.svg");
   </a>
 
   <div class="container hero__inner">
-    <img class="hero__logo" src={logo} alt="Trailroam logo" width="96" height="96" />
+    <img class="hero__logo" src={logo} alt="TrailRoam logo" width="96" height="96" />
     <p class="eyebrow hero__eyebrow">Chrome extension for Strava</p>
-    <h1 class="hero__title">Trailroam for Strava</h1>
+    <h1 class="hero__title">TrailRoam for Strava</h1>
     <p class="hero__tagline">
       All your activities and trails on one map. Analyze, explore, and plan your next
       adventure with a library stored in your browser.

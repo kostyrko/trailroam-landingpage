@@ -8,9 +8,9 @@ export interface Props {
 }
 
 const {
-  title = "Trailroam for Strava — All your activities on one map",
+  title = "TrailRoam for Strava — All your activities on one map",
   description =
-    "View all your Strava activities and trails on one map. Local-first, private, and right in your browser. Sync, explore, filter, and export your routes as GPX.",
+    "View all your Strava activities on one map, see where you haven't been yet, plan routes and export GPX files. Your library is stored in your browser.",
 } = Astro.props;
 
 // Astro resolves `site` + `base` for us; canonical + OG URLs use the live Pages URL.
@@ -37,7 +37,7 @@ const favicon = withBase("/favicon.svg");
 
     <!-- Open Graph -->
     <meta property="og:type" content="website" />
-    <meta property="og:site_name" content="Trailroam for Strava" />
+    <meta property="og:site_name" content="TrailRoam for Strava" />
     <meta property="og:title" content={title} />
     <meta property="og:description" content={description} />
     <meta property="og:url" content={canonical} />
